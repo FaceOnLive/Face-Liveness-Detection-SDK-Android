@@ -1,15 +1,64 @@
+# FaceRecognitionSDK-Android-App (customer demo)
+# Push: app source, Gradle, README, screenshots.
+# Do not push: AAR / natives (Releases), secrets, build output, kit-only scripts.
+
+# --- IDE / local ---
+.gradle/
+.idea/
+.vscode/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
 local.properties
+captures/
+
+# --- Build outputs ---
+**/build/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# --- Secrets / license ---
+keystore.properties
+*.jks
+*.keystore
+license.txt
+license.lic
+license.dat
+activation.dat
+FP1.*
+*.fp1
+
+# --- Runtime (download facerecognitionsdk.aar into app/libs/) ---
+*.aar
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Org / kit-only (not for customer GitHub) ---
+/scripts/
+/upload-library.py
+/upload_library.py
+/lib_drive.yaml
+/deploy.py
+__pycache__/
+*.pyc
+*.pyo
+.source_libraries/
+source_libraries/
+build_libraries/
+.patch_runtime_state.json
+**/.patch_runtime_state.json
+
+# Library staging output
+build/staging-deploy/
+
+PUBLISHING.md
+
+# Extra build / cache
+.kotlin/
+.externalNativeBuild/
+*.hprof
+*.log
+.venv/
+venv/

@@ -1,43 +1,286 @@
-<div align="center">
-  <a href="https://join.slack.com/t/faceonlive/shared_invite/zt-2drx19c5t-vQsR4TUGPD8oL7i7BXdKZA">Slack</a>
-    ·
-   <a href="https://www.faceonlive.com/">Website</a>
-    ·
-   <a href="https://portfolio.faceonlive.com">Portfolio</a>  
-    ·
-    <a href="https://www.huggingface.co/FaceOnLive">Hugging Face</a>
-    ·
-    <a href="https://getapi.faceonlive.com">Free APIs</a>
-    ·
-    <a href="https://github.com/FaceOnLive/OpenKYC">OpenKYC</a>  
-    ·
-    <a href="https://github.com/FaceOnLive/Mask-Face-Attendance-App-Flutter">Face Attendance</a>  
-    ·
-    <a href="mailto:contact@faceonlive.com">Contact</a>
-</div>
-<h1 align="center">Face Liveness Detection (Anti Spoofing) SDK For Android</h1>
-<p align="center">Robust, Realtime, On-Device Face Liveness Detection</p>
+<!-- faceonlive-brand:start -->
+<p align="center">
+  <a href="https://faceonlive.com/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/faceonlive-banner.svg" alt="FaceOnLive" width="288" height="100"></a>
+</p>
 
-### Documentation at https://docs.faceonlive.com
+<p align="center">
+<a href="https://solutions.faceonlive.si/docs"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/docs.svg" alt="Read the docs" width="137" height="28"></a>&nbsp;
+<a href="https://huggingface.co/FaceOnLive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/demos.svg" alt="Try live demos" width="142" height="28"></a>&nbsp;
+<a href="https://faceonlive.com/contacts/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/buttons/evaluation.svg" alt="Request evaluation" width="152" height="28"></a>
+<br>
+<a href="https://faceonlive.com/" title="FaceOnLive website"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/faceonlive.svg" alt="FaceOnLive website" width="24" height="24"></a>&ensp;
+<a href="mailto:contact@faceonlive.com" title="Email FaceOnLive"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/email.svg" alt="Email FaceOnLive" width="24" height="24"></a>&ensp;
+<a href="https://www.linkedin.com/company/faceonlive-sdk/" title="FaceOnLive on LinkedIn"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/linkedin.svg" alt="FaceOnLive on LinkedIn" width="24" height="24"></a>&ensp;
+<a href="https://x.com/face_on_live" title="FaceOnLive on X"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/x.svg" alt="FaceOnLive on X" width="24" height="24"></a>&ensp;
+<a href="https://huggingface.co/FaceOnLive" title="FaceOnLive on Hugging Face"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/icons/huggingface.svg" alt="FaceOnLive on Hugging Face" width="24" height="24"></a>
+<br>
+<a href="https://solutions.faceonlive.si/"><img src="https://raw.githubusercontent.com/FaceOnLive/.github/main/profile/assets/agent-solutions-badge.png" alt="Agent Solutions" width="168" height="23" align="absmiddle"></a>&nbsp;
+Self-hosted identity checks for AI agents via MCP and REST.
+</p>
 
-## :tada:  Try It Yourself
-### - Lite Version
-<a href="https://play.google.com/store/apps/details?id=com.ttv.livedemo" target="_blank">
-  <img alt="Get it on Google Play" src="https://goo.gl/cR2qQH" height="100"/>
-</a>
+<p align="center"><sub><b>On-device face recognition, 1:N identification and passive liveness detection SDK for Android (AAR, Kotlin/Java). Offline, no cloud. FaceOnLive.</b></sub></p>
 
-### - Advanced Version (✨NEW)
-<a href="https://play.google.com/store/apps/details?id=com.ttv.livedemo.ad" target="_blank">
-  <img alt="Get it on Google Play" src="https://goo.gl/cR2qQH" height="100"/>
-</a>
+> Part of the [FaceOnLive](https://faceonlive.com) on-premises identity verification suite · [solutions.faceonlive.si](https://solutions.faceonlive.si) · [Face-Liveness-Detection-SDK-Android on GitHub](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Android)
+<!-- faceonlive-brand:end -->
 
-#
-Integrated into [Huggingface Spaces 🤗](https://huggingface.co/spaces) using [Gradio](https://github.com/gradio-app/gradio). Try out the Web Demo: [![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/FaceOnLive/Face-Liveness-Detection-SDK)
-#
-https://user-images.githubusercontent.com/91896009/137519069-d4957c01-a6f1-4283-b5f0-844bc36b06e1.mp4
+# FaceOnLive Face Recognition & Liveness Detection SDK for Android — On-Device, Offline
 
+Jump: [Quick start](#quick-start) · [Get the library](#get-the-library-facerecognitionsdkaar) · [Run the demo](#run-the-demo) · [SDK License](#sdk-license) · [Setup on your own app](#setup-on-your-own-app) · [About SDK](#about-sdk)
 
-## :clap:  Supporters
-[![Stargazers repo roster for @faceonlive/Face-Liveness-Detection-SDK-Android](https://reporoster.com/stars/faceonlive/Face-Liveness-Detection-SDK-Android)](https://github.com/faceonlive/Face-Liveness-Detection-SDK-Android/stargazers)
-[![Forkers repo roster for @faceonlive/Face-Liveness-Detection-SDK-Android](https://reporoster.com/forks/faceonlive/Face-Liveness-Detection-SDK-Android)](https://github.com/faceonlive/Face-Liveness-Detection-SDK-Android/network/members)
-<p align="center"><a href="https://github.com/nastyox/Rando.js#nastyox"><img src="http://randojs.com/images/barsSmallTransparentBackground.gif" alt="Animated footer bars" width="100%"/></a></p>
+## Quick start
+
+- [ ] Clone FaceRecognition-LivenessDetection-Android
+- [ ] Download `facerecognitionsdk.aar` from Releases into `libs/` — [Get the library](#get-the-library-facerecognitionsdkaar)
+- [ ] Open the folder in Android Studio and run `:app` on a **physical** phone
+- [ ] The demo ships with a license key for `com.facesdk.facerecognitionsdk`; contact FaceOnLive for your own `applicationId`
+
+## Features
+
+| Feature | API |
+| ------- | --- |
+| **1:N identification** against the on-device gallery | `FaceGallery.identify` |
+| Face detection (bounding box, landmarks, pose, attributes) | `FaceDetector.detect` |
+| Passive liveness (anti-spoofing) | `face.liveness` · `FaceLimits.isLive` |
+| Face image quality | `face.face_quality` |
+| Face template extraction and similarity | `FaceDetector.template` · `FaceDetector.similarity` |
+| Enrollment with duplicate check | `FaceGallery.enroll` |
+| Guided camera capture (oval overlay, live coaching) | `FaceCaptureActivity` |
+| License and engine lifecycle | `FaceEngine.start` · `FaceEngine.licenseStatus` · `FaceEngine.machineCode` |
+
+## Before you start
+
+| Step | What you need |
+| ---- | ------------- |
+| 1 | Android Studio (Hedgehog or newer) and Java 17 |
+| 2 | `libs/facerecognitionsdk.aar` from the release page — see [Get the library](#get-the-library-facerecognitionsdkaar) |
+| 3 | A **physical** phone. The emulator has no usable camera for liveness |
+| 4 | A license key for your `applicationId`. The demo already has one for `com.facesdk.facerecognitionsdk` |
+
+### System requirements
+
+| Item | Minimum | Recommended |
+| ---- | ------- | ----------- |
+| Android | `minSdk 24` (Android 7.0) | Android 10 or newer |
+| ABI | `arm64-v8a` or `armeabi-v7a` | `arm64-v8a` |
+| RAM | 4 GB | 6 GB or more |
+| CPU | 4+ cores | Mid-range SoC from ~2019 or newer |
+| Camera | Front camera | 1080p, autofocus |
+| Device | Physical device | Same; the emulator is not for camera work |
+
+## Get the library (`facerecognitionsdk.aar`)
+
+`libs/facerecognitionsdk.aar` is empty on GitHub because the binary is too large. Gradle fails fast when the file is missing.
+
+**Download the engine from Releases**
+
+```bash
+cd FaceRecognition-LivenessDetection-Android
+```
+
+Put the file **here** — not in a nested folder:
+
+```text
+FaceRecognition-LivenessDetection-Android/
+└── libs/
+    └── facerecognitionsdk.aar
+```
+
+The engine is about 80 MB, so use ABI splits or an app bundle for release builds.
+
+## Run the demo
+
+1. Open **this** folder in Android Studio.
+2. Select a physical device and Run. Keep `applicationId` as `com.facesdk.facerecognitionsdk` — the bundled license key is tied to it.
+3. Wait for the engine to report **Ready** before using the camera.
+
+The demo is the `:app` module, with five tabs:
+
+| Tab | What it shows |
+| --- | ------------- |
+| **Identify** | Live 1:N against everyone enrolled, with liveness, then a result screen with the ranked matches |
+| **People** | Add one person with the capture coach, add many from photos or a folder, search, edit, delete |
+| **Attribute** | Every face in a photo: liveness, quality, detection score, pose, expression, age, gender, landmarks, closest match |
+| **Liveness** | Live anti-spoofing check on the camera feed |
+| **Settings** | Match, liveness, and pose thresholds; license status |
+
+## SDK License
+
+The demo runs as it is: a FaceOnLive key for `com.facesdk.facerecognitionsdk` is already in the code. Licenses are **offline** — once activated, nothing phones home — and each one is bound to your `applicationId`, so your own app needs its own key.
+
+### Set your SDK license
+
+| What | File | What to find |
+| ---- | ---- | ------------ |
+| The key itself | [`BuiltInLicense.kt`](app/src/main/java/com/facesdk/facerecognitionsdk/shell/engine/BuiltInLicense.kt) | `const val KEY` |
+| Where it is used | [`ShellApp.kt`](app/src/main/java/com/facesdk/facerecognitionsdk/shell/ShellApp.kt) | `FaceEngine.start(this, BuiltInLicense.KEY)` |
+| The id it is bound to | [`app/build.gradle`](app/build.gradle) | `applicationId` |
+
+Find this, and put your key in place of the demo one:
+
+```kotlin
+const val KEY =
+    "RlBMMQMAAQDJx5NBpyjuxrTSuz8MAgAA…"
+```
+
+Rebuild and run. The Settings tab shows the license state, and the engine reports `NOT_ACTIVATED`, `LICENSE_INVALID` or `LICENSE_EXPIRED` when a key does not fit the app.
+
+### How to get a key
+
+Contact FaceOnLive with the id you will ship. If we ask for a machine code, `FaceEngine.machineCode(context)` returns it. After activation, `FaceEngine.licenseStatus()` reports what the key unlocks.
+
+### License capabilities (Recognition + Liveness)
+
+| Capability | Meaning |
+| ---------- | ------- |
+| **Recognition** | Detection, attributes, quality, templates, 1:1 similarity, and 1:N identification |
+| **Liveness** | Passive anti-spoofing on camera frames and stills |
+
+## Setup on your own app
+
+You integrate from **this repository** — there is no package server, no Maven coordinate, and no remote dependency to add.
+
+1. Clone this repository and put `facerecognitionsdk.aar` in `libs/` ([above](#get-the-library-facerecognitionsdkaar)).
+2. Copy the two library modules into your project (or point at the clone):
+
+   ```text
+   face-recognition-kit/        FaceEngine, FaceGallery, FaceDetector, FaceLimits, image and camera helpers
+   face-recognition-capture/    FaceCaptureActivity, CaptureView, FaceCaptureState (optional capture coach)
+   ```
+
+3. `settings.gradle`:
+
+   ```groovy
+   include ':face-recognition-kit'
+   include ':face-recognition-capture'   // only if you want the capture coach
+   ```
+
+4. `app/build.gradle` — the app supplies the engine, because an Android library cannot package a local `.aar`:
+
+   ```groovy
+   android {
+       defaultConfig {
+           minSdk 24
+           ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' }
+       }
+       compileOptions {
+           sourceCompatibility JavaVersion.VERSION_17
+           targetCompatibility JavaVersion.VERSION_17
+       }
+   }
+
+   dependencies {
+       implementation project(':face-recognition-kit')
+       implementation project(':face-recognition-capture')
+       implementation files(rootProject.file('libs/facerecognitionsdk.aar'))
+   }
+   ```
+
+5. Start the engine once per process, with **your** license key.
+
+You do **not** need the demo's `:app` module.
+
+## About SDK
+
+Activate once at start-up, then call the engine. The first start loads the on-device models, so it takes a few seconds. Call it from a background thread.
+
+**1. Activate and initialize**
+
+```kotlin
+// Application.onCreate
+FaceEngine.start(context, "YOUR_LICENSE_KEY") { code ->
+    // code == IdentityEngine.SUCCESS when the engine is ready
+}
+
+FaceEngine.addListener { state -> /* LOADING, READY, NOT_ACTIVATED, LICENSE_EXPIRED, … */ }
+FaceEngine.isReady
+FaceEngine.licenseStatus()
+FaceEngine.machineCode(context)
+```
+
+**2. Read a face**
+
+```kotlin
+val faces = FaceDetector.detect(bitmap, FaceDetectionParam.allAttributes())
+val face = faces.first()
+face.liveness; face.face_quality; face.yaw; face.roll; face.pitch
+face.age; face.genderLabel; face.smile; face.mouth_opened
+
+val template = FaceDetector.template(bitmap, face)      // 1040 bytes
+val score = FaceDetector.similarity(templateA, templateB)
+```
+
+Detector tuning (`patchMode`, `patchSize`, `detectionThreshold`, `maxFaces`,
+`keepPartialFaces`) lives on the engine `FaceEngine.DetectOptions` — Luxand
+defaults `fast` / `640` / `0.64` / `100` / trim edge faces.
+
+**3. Enroll and identify (1:N)**
+
+```kotlin
+val gallery = FaceGallery.get(context)
+
+when (val outcome = gallery.enroll("Mina Ortiz", "Front desk", photo, limits)) {
+    is EnrollOutcome.Enrolled -> outcome.record.id       // and outcome.duplicate, outcome.report
+    is EnrollOutcome.Rejected -> outcome.reason
+}
+
+when (val outcome = gallery.identify(probe, limits, livenessOn = true)) {
+    is IdentifyOutcome.Done -> outcome.result.primary.best   // name, id, similarity
+    is IdentifyOutcome.Rejected -> outcome.reason            // no face, liveness failed, no template
+}
+```
+
+Enrolled people live in SQLite, with their photos in app-private storage. Ids are never reused.
+
+**4. The capture coach (optional)**
+
+Subclass `FaceCaptureActivity` for the oval guide, live coaching, and a hold-to-capture that only fires on a good frame:
+
+```kotlin
+class AddPersonActivity : FaceCaptureActivity() {
+    override fun resultPanelLayout() = R.layout.view_enroll_panel
+    override fun limits() = myLimits
+    override fun onCaptureAnalyzed(face: FaceBox?, faceCount: Int) { /* capturedPhoto(), retakeCapture() */ }
+}
+```
+
+**5. Thresholds**
+
+`FaceLimits` holds every threshold the checks use, so the library never reads your settings:
+
+```kotlin
+val limits = FaceLimits(
+    match = 0.80f,      // lowest similarity that counts as the same person
+    liveness = 0.50f,   // lowest liveness score that counts as a live face
+    yaw = 20f, roll = 20f, pitch = 20f,
+)
+```
+
+`FaceLimits.DEFAULT` is the engine's operating points. The helpers `isLive`, `poseOk`, and `matches` apply the same rule everywhere, so the capture coach, identify, and the attribute screen agree.
+
+**6. What each action did**
+
+`enroll`, `identify`, and `attributes` return a `CallReport`: the engine calls they made, what each returned, whether it passed, and how long it took.
+
+```kotlin
+report.success
+report.totalMs
+report.steps            // faceDetection, templateExtraction, similarity, duplicateCheck, save…
+report.steps[0].detail  // "1 face"
+```
+
+<!-- faceonlive-footer:start -->
+---
+
+## More from FaceOnLive
+
+| Product | Platforms |
+| ------- | --------- |
+| **Face Recognition + Liveness** | [Android](https://github.com/FaceOnLive/Face-Recognition-SDK-Android) · [iOS](https://github.com/FaceOnLive/Face-Recognition-SDK-iOS) · [Flutter](https://github.com/FaceOnLive/Face-Recognition-SDK-Flutter) · [Linux](https://github.com/FaceOnLive/Face-Recognition-SDK-Linux) · [Windows](https://github.com/FaceOnLive/Face-Recognition-SDK-Windows) · [.NET](https://github.com/FaceOnLive/Face-Recognition-SDK-Windows-DotNet) |
+| **Face Liveness Detection (anti-spoofing)** | [Android](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Android) · [iOS](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-iOS) · [Linux](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Linux) |
+| **ID Card, Passport & Driver License** | [Android](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android) · [iOS](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-iOS) · [Flutter](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Flutter) · [Linux](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Linux) · [Windows](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Windows) |
+| **ID Document Liveness** | [Linux](https://github.com/FaceOnLive/ID-Document-Liveness-Detection-SDK-Linux) |
+| **DeepFake Detection** | [Linux](https://github.com/FaceOnLive/DeepFake-Detection-SDK-Linux) |
+| **AI agents & MCP** | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) · [solutions.faceonlive.si](https://solutions.faceonlive.si) |
+
+**Website** [faceonlive.com](https://faceonlive.com) · **Docs** [solutions.faceonlive.si/docs](https://solutions.faceonlive.si/docs) · **Demos** [Hugging Face](https://huggingface.co/FaceOnLive) · **Contact** [contact@faceonlive.com](mailto:contact@faceonlive.com) · [LinkedIn](https://www.linkedin.com/company/faceonlive-sdk/) · [X](https://x.com/face_on_live)
+<!-- faceonlive-footer:end -->
