@@ -78,6 +78,10 @@ See the [hosted API option](https://solutions.faceonlive.si/hosted-api?utm_sourc
 |---|---|
 | Face recognition + liveness (Android) | [Face-Recognition-SDK-Android](https://github.com/FaceOnLive/Face-Recognition-SDK-Android) |
 | ID card, passport & driver license OCR (with document liveness) (Android) | [ID-Card-Passport-Recognition-SDK-Android](https://github.com/FaceOnLive/ID-Card-Passport-Recognition-SDK-Android) |
+| Liveness web demo (browser camera) | [Face-Liveness-Detection-SDK-Web](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Web) |
+| Liveness metrics: APCER, BPCER, EER | [liveness-eval-toolkit](https://github.com/FaceOnLive/liveness-eval-toolkit) |
+| Python client for the Identity Hub API | [faceonlive-python](https://github.com/FaceOnLive/faceonlive-python) |
+| eKYC, liveness and ID verification guides | [kyc-guides](https://github.com/FaceOnLive/kyc-guides) |
 | Identity verification for AI agents (MCP) | [IDV-Agent](https://github.com/FaceOnLive/IDV-Agent) |
 
 **Next step:** [read the Android docs](https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Android#fr-android) or [request a trial](https://solutions.faceonlive.si/?utm_source=github&utm_medium=readme&utm_campaign=Face-Liveness-Detection-SDK-Android).
